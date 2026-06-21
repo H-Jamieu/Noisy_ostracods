@@ -1,0 +1,11 @@
+analyses/*
+ckpt/*
+datasets/*
+log_dir/*
+sae_runs/*
+ipynbs/*
+fake_sem/*
+.vscode/*
+__pycache__/*
+*.log
+*.pyc
